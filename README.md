@@ -61,3 +61,4 @@
 | 57 | Recursion | 13/12/26 | [647. Palindromic Substrings](https://leetcode.com/problems/palindromic-substring/) |
 | 58 | Recursion | 13/12/26 | [131. Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) |
 | 59 | Recursion | 13/12/26 | [79. Word Search](https://leetcode.com/problems/word-search/) |
+| 60 | Recursion | 13/12/26 | [51. N-Queens](https://leetcode.com/problems/n-queens/) |
