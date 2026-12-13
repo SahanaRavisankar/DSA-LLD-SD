@@ -60,3 +60,4 @@
 | 56 | Recursion | 09/12/26 | [17. Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) |
 | 57 | Recursion | 13/12/26 | [647. Palindromic Substrings](https://leetcode.com/problems/palindromic-substring/) |
 | 58 | Recursion | 13/12/26 | [131. Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) |
+| 59 | Recursion | 13/12/26 | [79. Word Search](https://leetcode.com/problems/word-search/) |
