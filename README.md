@@ -58,3 +58,4 @@
 | 54 | Recursion | 08/12/26 | [90. Subsets II](https://leetcode.com/problems/subsets-ii/) |
 | 55 | Recursion | 08/12/26 | [216. Combination Sum III](https://leetcode.com/problems/combination-sum-iii/) |
 | 56 | Recursion | 09/12/26 | [17. Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) |
+| 57 | Recursion | 13/12/26 | [647. Palindromic Substrings](https://leetcode.com/problems/palindromic-substring/) |
