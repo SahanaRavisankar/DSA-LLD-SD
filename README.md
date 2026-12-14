@@ -67,3 +67,4 @@
 | 62 | Greedy | 14/12/26 | [455. Assign Cookies](https://leetcode.com/problems/assign-cookies/) |
 | 63 | Greedy | 14/12/26 | [860. Lemonade Change](https://leetcode.com/problems/lemonade-change/) |
 | 64 | Greedy | 14/12/26 | [55. Jump Game](https://leetcode.com/problems/jump-game/) |
+| 65 | Greedy | 14/12/26 | [435. Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) |
