@@ -63,3 +63,4 @@
 | 59 | Recursion | 13/12/26 | [79. Word Search](https://leetcode.com/problems/word-search/) |
 | 60 | Recursion | 13/12/26 | [51. N-Queens](https://leetcode.com/problems/n-queens/) |
 | 61 | Recursion | 14/12/26 | [36. Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) |
+| 62 | Recursion | 14/12/26 | [37. Sudoku Solver](https://leetcode.com/problems/sudoku-solver/) |
