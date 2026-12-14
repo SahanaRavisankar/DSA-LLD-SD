@@ -65,3 +65,4 @@
 | 61 | Recursion | 14/12/26 | [36. Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) |
 | 62 | Recursion | 14/12/26 | [37. Sudoku Solver](https://leetcode.com/problems/sudoku-solver/) |
 | 62 | Greedy | 14/12/26 | [455. Assign Cookies](https://leetcode.com/problems/assign-cookies/) |
+| 63 | Greedy | 14/12/26 | [860. Lemonade Change](https://leetcode.com/problems/lemonade-change/) |
