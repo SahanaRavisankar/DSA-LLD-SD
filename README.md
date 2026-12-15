@@ -69,3 +69,4 @@
 | 64 | Greedy | 14/12/26 | [55. Jump Game](https://leetcode.com/problems/jump-game/) |
 | 65 | Greedy | 14/12/26 | [435. Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) |
 | 66 | Greedy | 15/12/26 | [56. Merge Intervals](https://leetcode.com/problems/merge-intervals/) |
+| 67 | Greedy | 15/12/26 | [57. Insert Interval](https://leetcode.com/problems/insert-interval/) |
