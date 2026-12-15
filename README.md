@@ -70,3 +70,4 @@
 | 65 | Greedy | 14/12/26 | [435. Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) |
 | 66 | Greedy | 15/12/26 | [56. Merge Intervals](https://leetcode.com/problems/merge-intervals/) |
 | 67 | Greedy | 15/12/26 | [57. Insert Interval](https://leetcode.com/problems/insert-interval/) |
+| 68 | Greedy | 15/12/26 | [2406. Divide Intervals Into Minimum Number of Groups](https://leetcode.com/problems/divide-intervals-into-minimum-number-of-groups/) |
