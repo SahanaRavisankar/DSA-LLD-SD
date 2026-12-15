@@ -68,3 +68,4 @@
 | 63 | Greedy | 14/12/26 | [860. Lemonade Change](https://leetcode.com/problems/lemonade-change/) |
 | 64 | Greedy | 14/12/26 | [55. Jump Game](https://leetcode.com/problems/jump-game/) |
 | 65 | Greedy | 14/12/26 | [435. Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) |
+| 66 | Greedy | 15/12/26 | [56. Merge Intervals](https://leetcode.com/problems/merge-intervals/) |
