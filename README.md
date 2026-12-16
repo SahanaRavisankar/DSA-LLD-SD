@@ -77,3 +77,4 @@
 | 72 | Sliding Window | 16/12/26 | [1423. Maximum Points You Can Obtain from Cards](https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/) |
 | 73 | Bit Manipulation | 16/12/26 | [191. Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) |
 | 74 | Bit Manipulation | 16/12/26 | [231. Power of Two](https://leetcode.com/problems/power-of-two/) |
+| 75 | Sliding Window | 16/12/26 | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) |
