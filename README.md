@@ -74,3 +74,4 @@
 | 69 | Recursion | 16/12/26 | [678. Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) |
 | 70 | Recursion | 16/12/26 | [135. Candy](https://leetcode.com/problems/candy/) |
 | 71 | Recursion | 16/12/26 | [45. Jump Game II](https://leetcode.com/problems/jump-game-ii/) |
+| 72 | Sliding Window | 16/12/26 | [1423. Maximum Points You Can Obtain from Cards](https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/) |
