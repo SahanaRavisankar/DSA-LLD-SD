@@ -73,3 +73,4 @@
 | 68 | Greedy | 15/12/26 | [2406. Divide Intervals Into Minimum Number of Groups](https://leetcode.com/problems/divide-intervals-into-minimum-number-of-groups/) |
 | 69 | Recursion | 16/12/26 | [678. Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) |
 | 70 | Recursion | 16/12/26 | [135. Candy](https://leetcode.com/problems/candy/) |
+| 71 | Recursion | 16/12/26 | [45. Jump Game II](https://leetcode.com/problems/jump-game-ii/) |
