@@ -82,3 +82,4 @@
 | 77 | Sliding Window | 18/12/26 | [424. Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) |
 | 78 | Sliding Window | 18/12/26 | [904. Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) |
 | 79 | Bit Manipulation | 18/12/26 | [2220. Minimum Bit Flips to Convert Number](https://leetcode.com/problems/power-of-two/) |
+| 80 | Bit Manipulation | 18/12/26 | [136. Single Number](https://leetcode.com/problems/single-number/) |
