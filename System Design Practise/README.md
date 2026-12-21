@@ -3,3 +3,4 @@
 |s.no | Topic | Date | Question Link |
 |---|---|---|---|
 | 1 | Core Concepts | 21/12/26 | [Calculate System Availability](https://algomaster.io/practice/system-design/calculate-system-availability) |
+| 2 | Core Concepts | 21/12/26 | [Solve Little's Law](https://algomaster.io/practice/system-design/solve-littles-law) |
