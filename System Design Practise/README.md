@@ -4,3 +4,4 @@
 |---|---|---|---|
 | 1 | Core Concepts | 21/12/26 | [Calculate System Availability](https://algomaster.io/practice/system-design/calculate-system-availability) |
 | 2 | Core Concepts | 21/12/26 | [Solve Little's Law](https://algomaster.io/practice/system-design/solve-littles-law) |
+| 3 | Core Concepts | 21/12/26 | [Plan Reliability Recovery Targets](https://algomaster.io/practice/system-design/plan-reliability-recovery-targets) |
