@@ -84,3 +84,4 @@
 | 79 | Bit Manipulation | 18/12/26 | [2220. Minimum Bit Flips to Convert Number](https://leetcode.com/problems/power-of-two/) |
 | 80 | Bit Manipulation | 18/12/26 | [136. Single Number](https://leetcode.com/problems/single-number/) |
 | 81 | Sliding Window | 21/12/26 | [76. Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) |
+| 82 | Bit Manipulation | 21/12/26 | [137. Single Number II](https://leetcode.com/problems/single-number-ii/) |
