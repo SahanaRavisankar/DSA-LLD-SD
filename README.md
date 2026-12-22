@@ -88,3 +88,4 @@
 | 83 | Bit Manipulation | 21/12/26 | [260. Single Number III](https://leetcode.com/problems/single-number-iii/) |
 | 84 | Bit Manipulation | 21/12/26 | [29. Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) |
 | 85 | Sliding Window | 21/12/26 | [1358. Number of Substrings Containing All Three Characters](https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/) |
+| 86 | Sliding Window | 22/12/26 | [930. Binary Subarrays With Sum](https://leetcode.com/problems/binary-subarrays-with-sum/) |
