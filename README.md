@@ -90,3 +90,4 @@
 | 85 | Sliding Window | 21/12/26 | [1358. Number of Substrings Containing All Three Characters](https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/) |
 | 86 | Sliding Window | 22/12/26 | [930. Binary Subarrays With Sum](https://leetcode.com/problems/binary-subarrays-with-sum/) |
 | 87 | Sliding Window | 22/12/26 | [1248. Count Number of Nice Subarrays](https://leetcode.com/problems/count-number-of-nice-subarrays/) |
+| 88 | Sliding Window | 22/12/26 | [992. Subarrays with K Different Integers](https://leetcode.com/problems/subarrays-with-k-different-integers/) |
