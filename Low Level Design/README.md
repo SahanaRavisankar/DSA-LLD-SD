@@ -7,4 +7,5 @@
 | 3 | OOP Fundamentals | 22/12/26 | [Design Traffic Light Controller](https://algomaster.io/practice/low-level-design/design-traffic-light) |
 | 4 | OOP Fundamentals | 22/12/26 | [Design Plugin Editor](https://algomaster.io/practice/low-level-design/design-plugin-editor) |
 | 5 | OOP Fundamentals | 23/12/26 | [Design Bank Account](https://algomaster.io/practice/low-level-design/design-bank-account) |
-
+| 6 | OOP Fundamentals | 23/12/26 | [Design a Temperature Sensor](https://algomaster.io/practice/low-level-design/design-temperature-sensor) |
+| 7 | OOP Fundamentals | 23/12/26 | [Design a Shape Calculator](https://algomaster.io/practice/low-level-design/design-shape-calculator) |
