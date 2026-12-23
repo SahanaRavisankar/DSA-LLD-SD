@@ -96,3 +96,4 @@
 | 91 | Stacks-Queues | 23/12/26 | [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) |
 | 92 | Stacks-Queues | 23/12/26 | [496. Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) |
 | 93 | Stacks-Queues | 23/12/26 | [503. Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) |
+| 94 | Stacks-Queues | 23/12/26 | [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) |
