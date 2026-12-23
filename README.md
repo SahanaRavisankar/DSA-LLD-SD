@@ -92,3 +92,4 @@
 | 87 | Sliding Window | 22/12/26 | [1248. Count Number of Nice Subarrays](https://leetcode.com/problems/count-number-of-nice-subarrays/) |
 | 88 | Sliding Window | 22/12/26 | [992. Subarrays with K Different Integers](https://leetcode.com/problems/subarrays-with-k-different-integers/) |
 | 89 | Stacks-Queues | 23/12/26 | [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) |
+| 90 | Stacks-Queues | 23/12/26 | [225. Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) |
