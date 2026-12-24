@@ -99,3 +99,4 @@
 | 94 | Stacks-Queues | 23/12/26 | [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) |
 | 95 | Stacks-Queues | 24/12/26 | [907. Sum of Subarray Minimums](https://leetcode.com/problems/sum-of-subarray-minimums/) |
 | 96 | Stacks-Queues | 24/12/26 | [2104. Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) |
+| 97 | Stacks-Queues | 24/12/26 | [402. Remove K Digits](https://leetcode.com/problems/remove-k-digits/) |
