@@ -102,3 +102,4 @@
 | 97 | Stacks-Queues | 24/12/26 | [402. Remove K Digits](https://leetcode.com/problems/remove-k-digits/) |
 | 98 | Stacks-Queues | 25/12/26 | [155. Min Stack](https://leetcode.com/problems/min-stack/) |
 | 99 | Stacks-Queues | 25/12/26 | [239. Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) |
+| 100 | Arrays | 25/12/26 | [42. Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) |
