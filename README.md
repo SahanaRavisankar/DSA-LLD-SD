@@ -104,3 +104,4 @@
 | 99 | Stacks-Queues | 25/12/26 | [239. Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) |
 | 100 | Arrays | 25/12/26 | [42. Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) |
 | 101 | Stacks | 30/12/26 | [84. Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) |
+| 102 | Stacks | 30/12/26 | [85. Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) |
