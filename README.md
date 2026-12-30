@@ -105,3 +105,4 @@
 | 100 | Arrays | 25/12/26 | [42. Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) |
 | 101 | Stacks | 30/12/26 | [84. Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) |
 | 102 | Stacks | 30/12/26 | [85. Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) |
+| 103 | Stacks | 30/12/26 | [901. Online Stock Span](https://leetcode.com/problems/online-stock-span/) |
