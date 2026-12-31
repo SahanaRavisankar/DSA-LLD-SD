@@ -109,3 +109,4 @@
 | 104 | Binary Trees | 31/12/26 | [94. Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) |
 | 105 | Binary Trees | 31/12/26 | [144. Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) |
 | 106 | Binary Trees | 31/12/26 | [145. Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) |
+| 107 | Binary Trees | 31/12/26 | [102. Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) |
