@@ -106,3 +106,4 @@
 | 101 | Stacks | 30/12/26 | [84. Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) |
 | 102 | Stacks | 30/12/26 | [85. Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) |
 | 103 | Stacks | 30/12/26 | [901. Online Stock Span](https://leetcode.com/problems/online-stock-span/) |
+| 104 | Binary Trees | 31/12/26 | [94. Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) |
