@@ -115,3 +115,4 @@
 | 110 | Binary Tree | 02/01/27 | [100. Same Tree](https://leetcode.com/problems/same-tree/) |
 | 111 | Binary Tree | 02/01/27 | [101. Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) |
 | 112 | Binary Tree | 02/01/27 | [543. Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) |
+| 113 | Binary Tree | 02/01/27 | [110. Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) |
