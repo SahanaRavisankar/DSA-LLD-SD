@@ -111,3 +111,4 @@
 | 106 | Binary Trees | 31/12/26 | [145. Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) |
 | 107 | Binary Trees | 31/12/26 | [102. Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) |
 | 108 | Binary Search | 01/01/27 | [278. First Bad Version](https://leetcode.com/problems/first-bad-version/) |
+| 109 | String | 02/01/27 | [1796. Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) |
