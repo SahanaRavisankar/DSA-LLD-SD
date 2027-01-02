@@ -113,3 +113,4 @@
 | 108 | Binary Search | 01/01/27 | [278. First Bad Version](https://leetcode.com/problems/first-bad-version/) |
 | 109 | String | 02/01/27 | [1796. Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) |
 | 110 | Binary Tree | 02/01/27 | [100. Same Tree](https://leetcode.com/problems/same-tree/) |
+| 111 | Binary Tree | 02/01/27 | [543. Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) |
